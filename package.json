@@ -33,7 +33,7 @@
     "eslint-plugin-prettier": "^5.5.4",
     "husky": "^9.1.7",
     "jest": "^30.2.0",
-    "sst": "^3.17.21",
+    "sst": "^3.17.24",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.46.2"
   },
